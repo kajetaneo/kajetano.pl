@@ -54,7 +54,9 @@ const year = new Date().getFullYear();
             {services.items.map((s, i) => (
               <li class="rise" style={`--i:${i}`}>
                 <h3>{s.name}</h3><span class="tag">{s.tag}</span>
-                <p>{s.text}</p>
+                <p>{s.link && s.linkLabel && s.text.includes(s.linkLabel)
+                  ? (() => { const [a, ...b] = s.text.split(s.linkLabel); return <>{a}<a class="link" href={s.link} target="_blank" rel="noopener">{s.linkLabel}</a>{b.join(s.linkLabel)}</>; })()
+                  : s.text}</p>
               </li>
             ))}
           </ul>
