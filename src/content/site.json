@@ -120,6 +120,7 @@
     "title": "Portfolio",
     "lead": "Duże i małe marki. Jednym pomagałem stawiać pierwsze kroki w social mediach, z innymi biłem rekordy na TikToku.",
     "brands": [
+      "Wizz Air",
       "SkyShowtime",
       "Frisco",
       "Ubisoft",
@@ -131,6 +132,16 @@
       "SimplyBuy"
     ],
     "projects": [
+      {
+        "name": "Wizz Air",
+        "kind": "Instagram, rolka",
+        "text": "Promocja nowych tras Wizz Air do Egiptu. Zabrałem obserwujących tam, gdzie te loty prowadzą: między kolosy świątyni w Karnaku.",
+        "link": "https://www.instagram.com/kajetano/reel/DgcXvoVRBfi/",
+        "linkLabel": "Rolka na Instagramie",
+        "image": "wizzair-egipt.jpg",
+        "imageAlt": "Kamienne posągi faraonów w świątyni Karnak w Luksorze, w pełnym słońcu",
+        "imagePosition": "50% 35%"
+      },
       {
         "name": "Xiaomi Polska",
         "kind": "TikTok, stała obsługa",
