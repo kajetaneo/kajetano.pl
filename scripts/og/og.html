@@ -1,0 +1,26 @@
+<!doctype html>
+<!-- Szablon obrazka do udostępniania (public/og.jpg, 1200×630).
+     Generowanie: bash scripts/og/render.sh  (?lang=en daje wersję angielską) -->
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:B;src:url(../../node_modules/@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-ext-wght-normal.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:B;src:url(../../node_modules/@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:I;src:url(../../node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:I;src:url(../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2) format('woff2');font-weight:100 900}
+*{margin:0;box-sizing:border-box}
+html,body{width:1200px;height:630px;overflow:hidden;background:#fbf8f3;color:#101418}
+.wrap{display:grid;grid-template-columns:1fr 470px;gap:40px;height:100%;padding:40px}
+.txt{display:flex;flex-direction:column;justify-content:space-between;padding:16px 0 16px 24px}
+.mark{font:700 34px/1 B;letter-spacing:-.02em}.mark span,.dot{color:#ff5a36}
+h1{font:700 92px/.98 B;letter-spacing:-.035em}
+p{font:400 27px/1.4 I;color:#2a3138;max-width:560px}
+.ph{border-radius:24px;overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+</style></head><body><div class="wrap">
+<div class="txt"><div class="mark">kajetano<span>.</span></div>
+<h1 id="h">Cześć, tu<br>Kajetan<span class="dot">!</span></h1>
+<p id="p">Relacje z eventów, wideo UGC i kampanie z twórcą, którego śledzi 150 000+ osób.</p></div>
+<div class="ph"><img src="../../src/assets/img/kajetan-astronauta.jpg" alt=""></div>
+</div><script>
+if(location.search.includes('lang=en')){document.documentElement.lang='en';
+h.innerHTML='Hi, I’m<br>Kajetan<span class="dot">!</span>';
+p.textContent='Event coverage, UGC video and campaigns with a creator followed by 150,000+ people.';}
+</script></body></html>

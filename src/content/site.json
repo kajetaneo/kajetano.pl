@@ -3,7 +3,7 @@
   "meta": {
     "url": "https://kajetano.pl",
     "title": "Kajetano – marketing w social mediach, UGC i relacje z eventów",
-    "description": "Kajetan Pilachowski (Kajetano): twórca podróżniczy i marketingowiec. Relacje z eventów w social mediach, wideo UGC, reklamy i kampanie z influencerem, którego śledzi ponad 100 000 osób.",
+    "description": "Kajetan Pilachowski (Kajetano): twórca podróżniczy i marketingowiec. Relacje z eventów w social mediach, wideo UGC, reklamy i kampanie z influencerem, którego śledzi ponad 150 000 osób.",
     "ogImage": "og.jpg",
     "googleVerification": "hq5FANgh0PwZ9kkK5koHrV19RC2oXvy9t4lNsgJovuo"
   },
@@ -63,7 +63,7 @@
     "imageAlt": "Kajetan siedzi na ławce na tle kolorowej marokańskiej mozaiki",
     "paragraphs": [
       "Nazywam się Kajetan Pilachowski, ale część z Was zna mnie jako Kajetano. Pasja do kreatywnego marketingu stała się moją pracą.",
-      "Ponad dziewięć lat temu zaczynałem od gamingowego contentu. Dziś prowadzę podróżniczy profil, który na różnych platformach śledzi już ponad 100 000 osób.",
+      "Ponad dziewięć lat temu zaczynałem od gamingowego contentu. Dziś prowadzę podróżniczy profil, który na różnych platformach śledzi już ponad 150 000 osób.",
       "Praca w dużych korporacjach nauczyła mnie, co działa, a czego lepiej unikać. Dzięki temu rozumiem, czego potrzebuje marka, i wiem, jak to dowieźć.",
       "W lutym 2024 roku rzuciłem korpo i w pełni zająłem się tym, co naprawdę mnie napędza."
     ],
@@ -94,8 +94,8 @@
       },
       {
         "name": "Influencer",
-        "tag": "100 000+ osób",
-        "text": "Pokażę Twój produkt, usługę albo sklep na moich profilach. Śledzi je ponad 100 000 osób, a posty docierają co miesiąc do milionów."
+        "tag": "150 000+ osób",
+        "text": "Pokażę Twój produkt, usługę albo sklep na moich profilach. Śledzi je ponad 150 000 osób, a posty docierają co miesiąc do milionów."
       }
     ]
   },
@@ -105,7 +105,7 @@
     "imageAlt": "Kajetan prowadzi premierę robota Narwal na scenie przed dziennikarzami",
     "items": [
       {
-        "value": "100 000+",
+        "value": "150 000+",
         "label": "osób śledzi moje profile w social mediach"
       },
       {
@@ -122,6 +122,7 @@
     "title": "Portfolio",
     "lead": "Duże i małe marki. Jednym pomagałem stawiać pierwsze kroki w social mediach, z innymi biłem rekordy na TikToku.",
     "brands": [
+      "Komisja Europejska",
       "InPost",
       "Wizz Air",
       "SkyShowtime",
@@ -135,6 +136,16 @@
       "SimplyBuy"
     ],
     "projects": [
+      {
+        "name": "Komisja Europejska",
+        "kind": "Relacja z konferencji, TikTok + Instagram",
+        "text": "Relacja z konferencji Connecting Europe Days w Brukseli i dwie rolki o zmianach w transporcie kolejowym i lotniczym w Polsce i Europie. Ponad 150 000 wyświetleń organicznie.",
+        "link": "https://www.instagram.com/kajetano/reel/DebrEPSsEJx/",
+        "linkLabel": "Rolka na Instagramie",
+        "image": "komisja-europejska-cedays.jpg",
+        "imageAlt": "Przewodnicząca Komisji Europejskiej przemawia na scenie Connecting Europe Days w Brukseli, za nią wielki ekran",
+        "imagePosition": "50% 45%"
+      },
       {
         "name": "InPost",
         "kind": "Instagram, rolka",
@@ -224,36 +235,6 @@
         "image": "simplybuy.jpg",
         "imageAlt": "Chłopak biegnie przez plac w Warszawie z pudełkiem mystery box",
         "imagePosition": "50% 25%"
-      },
-      {
-        "name": "Xiaomi Studios",
-        "kind": "Zarządzanie projektem",
-        "text": "Prowadzenie projektu w Polsce, współpraca z agencjami i twórcami wideo, wsparcie merytoryczne.",
-        "link": "https://www.youtube.com/watch?v=LJVyIrabmhk",
-        "linkLabel": "Zobacz wideo",
-        "image": "xiaomi-studios.jpg",
-        "imageAlt": "Kilka osób nagrywa scenę przy statywie w zabytkowym wnętrzu",
-        "imagePosition": ""
-      },
-      {
-        "name": "PKP Cargo",
-        "kind": "Kampania „Lato z parowozami”",
-        "text": "Wakacyjna współpraca na moich i firmowych profilach: eventy, relacje i angażowanie widzów.",
-        "link": "https://www.tiktok.com/@kajetaneo/video/7251200595460181274",
-        "linkLabel": "Zobacz wideo",
-        "image": "pkp-chabowka.jpg",
-        "imageAlt": "Tablica stacji Chabówka na tle zabytkowego wagonu",
-        "imagePosition": ""
-      },
-      {
-        "name": "SkyShowtime",
-        "kind": "UGC przy premierze",
-        "text": "Wideo UGC na TikToka i Instagrama przy premierze serialu „Dexter: Grzech pierworodny”.",
-        "link": "",
-        "linkLabel": "",
-        "image": "skyshowtime.jpg",
-        "imageAlt": "Telewizor z logo SkyShowtime i ręka trzymająca pilota",
-        "imagePosition": ""
       }
     ]
   },
