@@ -120,6 +120,7 @@
     "title": "Portfolio",
     "lead": "Duże i małe marki. Jednym pomagałem stawiać pierwsze kroki w social mediach, z innymi biłem rekordy na TikToku.",
     "brands": [
+      "InPost",
       "Wizz Air",
       "SkyShowtime",
       "Frisco",
@@ -132,6 +133,16 @@
       "SimplyBuy"
     ],
     "projects": [
+      {
+        "name": "InPost",
+        "kind": "Instagram, rolka",
+        "text": "Wysyłka walizki i paczki za granicę z InPostem jako alternatywa dla bagażu rejestrowanego w samolocie. Ponad 150 000 wyświetleń organicznie, bez płatnej promocji.",
+        "link": "https://www.instagram.com/kajetano/reel/DfUxTWjMW8o/",
+        "linkLabel": "Rolka na Instagramie",
+        "image": "inpost-walizka.jpg",
+        "imageAlt": "Kajetan wkłada czarną walizkę do skrytki paczkomatu InPost z napisem „From Poland with love”",
+        "imagePosition": "50% 30%"
+      },
       {
         "name": "Wizz Air",
         "kind": "Instagram, rolka",
