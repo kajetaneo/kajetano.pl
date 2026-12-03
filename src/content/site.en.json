@@ -1,0 +1,302 @@
+{
+  "_info": "ALL CONTENT OF THE ENGLISH PAGE (kajetano.pl/en/). Same fields as site.json. Photos: filename only, from src/assets/img.",
+  "lang": {
+    "code": "en",
+    "locale": "en_GB",
+    "path": "/en/",
+    "other": {
+      "code": "pl",
+      "locale": "pl_PL",
+      "label": "PL",
+      "name": "Wersja polska",
+      "href": "/"
+    }
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "homeAria": "Kajetano, back to top",
+    "navAria": "Main",
+    "contact": "Contact",
+    "profilesAria": "My profiles",
+    "hello": "Hi there!",
+    "writeMail": "Send me an email",
+    "footerNavAria": "Footer",
+    "social": "Social media",
+    "noCookies": "No cookies.",
+    "ogAlt": "Kajetano – Kajetan Pilachowski, social media marketing"
+  },
+  "meta": {
+    "url": "https://kajetano.pl",
+    "title": "Kajetano – social media marketing, UGC and live event coverage",
+    "description": "Kajetan Pilachowski (Kajetano): travel creator and marketer from Poland. Live event coverage on social media, UGC video, video ads and influencer campaigns with a creator followed by 150,000+ people.",
+    "ogImage": "og-en.jpg",
+    "googleVerification": "hq5FANgh0PwZ9kkK5koHrV19RC2oXvy9t4lNsgJovuo"
+  },
+  "person": {
+    "name": "Kajetan Pilachowski",
+    "alias": "Kajetano",
+    "role": "Travel creator and marketer",
+    "emailUser": "kontakt",
+    "emailDomain": "kajetano.pl"
+  },
+  "socials": [
+    {
+      "name": "Instagram",
+      "handle": "@kajetano",
+      "url": "https://www.instagram.com/kajetano/"
+    },
+    {
+      "name": "TikTok",
+      "handle": "@kajetaneo",
+      "url": "https://www.tiktok.com/@kajetaneo"
+    },
+    {
+      "name": "Facebook",
+      "handle": "kajetaneo",
+      "url": "https://www.facebook.com/kajetaneo"
+    }
+  ],
+  "nav": [
+    {
+      "label": "About",
+      "href": "#o-mnie"
+    },
+    {
+      "label": "Services",
+      "href": "#uslugi"
+    },
+    {
+      "label": "Portfolio",
+      "href": "#portfolio"
+    },
+    {
+      "label": "Testimonials",
+      "href": "#opinie"
+    }
+  ],
+  "hero": {
+    "title": "Hi, I’m Kajetan!",
+    "lead": "I’ve been doing social media marketing for almost 10 years. I’ll cover your event live, shoot UGC video and, while I’m at it, tip you off on cheap flights to Asia.",
+    "cta": "Let’s work together",
+    "ctaSecondary": "See my work",
+    "image": "kajetan-astronauta.jpg",
+    "imageAlt": "Kajetan in a silver astronaut suit and blue sunglasses, in blue light"
+  },
+  "about": {
+    "title": "Who I am",
+    "image": "kajetan-maroko.jpg",
+    "imageAlt": "Kajetan sitting on a bench in front of a colourful Moroccan mosaic",
+    "paragraphs": [
+      "My name is Kajetan Pilachowski, but many of you know me as Kajetano. My passion for creative marketing became my job.",
+      "I started with gaming content over nine years ago. Today I run a travel profile followed by more than 150,000 people across platforms.",
+      "Working at big corporations taught me what works and what’s better avoided. So I understand what a brand needs, and I know how to deliver it.",
+      "In February 2024 I quit the corporate world to focus fully on what really drives me."
+    ],
+    "signature": "Kajetan",
+    "signatureRole": "Kajetano, creator and marketer"
+  },
+  "services": {
+    "title": "What I can do for you",
+    "image": "ecoflow-plan.jpg",
+    "imageAlt": "Crew on the EcoFlow set watching footage on a monitor",
+    "items": [
+      {
+        "name": "Content creator",
+        "tag": "photo and video",
+        "text": "Photo and video content for your brand’s profiles. Based on your script, or on an idea we come up with together from scratch."
+      },
+      {
+        "name": "Live event coverage",
+        "tag": "live",
+        "text": "Real-time stories, chats with people, replies to comments and quick edits, so your event lives online, not just in the room."
+      },
+      {
+        "name": "Video ads",
+        "tag": "with a crew",
+        "text": "Together with Trio Stories, a production house I’m a member of, I’ll make an ad that hooks people and stays with them longer than one scroll.",
+        "link": "https://triostories.com/",
+        "linkLabel": "Trio Stories"
+      },
+      {
+        "name": "Influencer",
+        "tag": "150,000+ people",
+        "text": "I’ll feature your product, service or shop on my profiles. More than 150,000 people follow them, and my posts reach millions every month."
+      }
+    ]
+  },
+  "stats": {
+    "title": "In numbers",
+    "image": "narwal-scena.jpg",
+    "imageAlt": "Kajetan hosting the Narwal robot launch on stage in front of journalists",
+    "items": [
+      {
+        "value": "150,000+",
+        "label": "people follow my social media profiles"
+      },
+      {
+        "value": "2M+",
+        "label": "people I reach every month"
+      },
+      {
+        "value": "10+ years",
+        "label": "in marketing"
+      }
+    ]
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "lead": "Big brands and small ones. I helped some take their first steps on social media, and broke TikTok records with others.",
+    "brands": [
+      "European Commission",
+      "InPost",
+      "Wizz Air",
+      "SkyShowtime",
+      "Frisco",
+      "Ubisoft",
+      "Xiaomi",
+      "Amazfit",
+      "PKP Cargo",
+      "Narwal",
+      "EcoFlow",
+      "SimplyBuy"
+    ],
+    "projects": [
+      {
+        "name": "European Commission",
+        "kind": "Conference coverage, TikTok + Instagram",
+        "text": "Coverage of the Connecting Europe Days conference in Brussels and two reels on changes in rail and air transport in Poland and Europe. Over 150,000 organic views.",
+        "link": "https://www.instagram.com/kajetano/reel/DebrEPSsEJx/",
+        "linkLabel": "Instagram reel",
+        "image": "komisja-europejska-cedays.jpg",
+        "imageAlt": "President of the European Commission speaking on the Connecting Europe Days stage in Brussels, a giant screen behind her",
+        "imagePosition": "50% 45%"
+      },
+      {
+        "name": "InPost",
+        "kind": "Instagram reel",
+        "text": "Shipping a suitcase and parcels abroad with InPost as an alternative to checked airline baggage. Over 150,000 organic views, no paid promotion.",
+        "link": "https://www.instagram.com/kajetano/reel/DfUxTWjMW8o/",
+        "linkLabel": "Instagram reel",
+        "image": "inpost-walizka.jpg",
+        "imageAlt": "Kajetan putting a black suitcase into an InPost parcel locker with a “From Poland with love” sign",
+        "imagePosition": "50% 30%"
+      },
+      {
+        "name": "Wizz Air",
+        "kind": "Instagram reel",
+        "text": "Promoting Wizz Air’s new routes to Egypt. I took my followers where those flights go: among the colossal statues of the Karnak temple.",
+        "link": "https://www.instagram.com/kajetano/reel/DgcXvoVRBfi/",
+        "linkLabel": "Instagram reel",
+        "image": "wizzair-egipt.jpg",
+        "imageAlt": "Stone pharaoh statues at the Karnak temple in Luxor, in full sun",
+        "imagePosition": "50% 35%"
+      },
+      {
+        "name": "Xiaomi Poland",
+        "kind": "TikTok, ongoing management",
+        "text": "For years the No. 1 brand profile on TikTok in Poland. Over 700,000 followers, millions of views and live product launches.",
+        "link": "https://www.tiktok.com/@xiaomi.polska/",
+        "linkLabel": "TikTok profile",
+        "image": "xiaomi-scena.jpg",
+        "imageAlt": "Xiaomi launch: host on stage in front of a huge screen showing a smart band",
+        "imagePosition": ""
+      },
+      {
+        "name": "Ubisoft Poland",
+        "kind": "TikTok, ongoing management",
+        "text": "Over 50,000 new followers in a year, and dozens of videos with hundreds of thousands of organic views.",
+        "link": "https://www.tiktok.com/@ubisoftpl",
+        "linkLabel": "TikTok profile",
+        "image": "ubisoft.jpg",
+        "imageAlt": "Holiday artwork: an assassin in a white hood holding a gift by a door",
+        "imagePosition": ""
+      },
+      {
+        "name": "Amazfit × Yeman Crippa",
+        "kind": "Production, Italy",
+        "text": "Producer of a photo shoot and film set at Lake Garda with brand ambassador Yeman Crippa.",
+        "link": "",
+        "linkLabel": "",
+        "image": "amazfit-garda.jpg",
+        "imageAlt": "Runner with an Amazfit watch on his wrist holding track spikes",
+        "imagePosition": ""
+      },
+      {
+        "name": "Narwal",
+        "kind": "Event hosting",
+        "text": "Hosted the brand’s first press event in Poland, at Art Box in Warsaw.",
+        "link": "",
+        "linkLabel": "",
+        "image": "narwal-scena.jpg",
+        "imageAlt": "Kajetan on the Narwal launch stage, a robot vacuum on the screen",
+        "imagePosition": ""
+      },
+      {
+        "name": "King of the Bay 2025 & 2026",
+        "kind": "Live event coverage",
+        "text": "Two editions in a row, in 2025 and 2026. Live social media coverage: stories, audience interaction and editing.",
+        "link": "https://www.instagram.com/king_of_the_bay/",
+        "linkLabel": "Event’s Instagram",
+        "image": "king-of-the-bay.jpg",
+        "imageAlt": "Windsurfer with a red sail jumping over a wave in the Bay of Puck",
+        "imagePosition": ""
+      },
+      {
+        "name": "EcoFlow",
+        "kind": "Production, German market",
+        "text": "Production management of EcoFlow solar panel ads for the German market.",
+        "link": "https://youtu.be/znOvu7UeYlw",
+        "linkLabel": "Watch the ad",
+        "image": "ecoflow-plan-2.jpg",
+        "imageAlt": "EcoFlow crew on set by the preview monitor",
+        "imagePosition": ""
+      },
+      {
+        "name": "SimplyBuy",
+        "kind": "E-commerce from scratch",
+        "text": "Social media for a brand-new shop from day one: 2,000 followers and over a million views in the first month.",
+        "link": "https://www.tiktok.com/@simplybuypl",
+        "linkLabel": "TikTok profile",
+        "image": "simplybuy.jpg",
+        "imageAlt": "Young man running across a square in Warsaw with a mystery box",
+        "imagePosition": "50% 25%"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "What brands say",
+    "items": [
+      {
+        "quote": "Kajetan did the impossible by building the biggest brand profile on TikTok in Poland. Great knowledge of social media and quick to react to trends, or even to start them. It’s hard to find a better person to run a TikTok.",
+        "author": "Xiaomi Poland",
+        "role": "TikTok, ongoing management"
+      },
+      {
+        "quote": "Working with Kajetan is a real pleasure. He understands the mechanics and trends of social media really well, especially TikTok. Thanks to his knowledge, professionalism, reliability and creative approach, we run our brands’ communication with success.",
+        "author": "Ubisoft Poland",
+        "role": "TikTok, ongoing management"
+      },
+      {
+        "quote": "Great cooperation, fast action and very high-quality results. The shoot in Italy was a huge challenge, but with Kajetan looking after it, everything went smoothly and to plan.",
+        "author": "Amazfit",
+        "role": "Shoot at Lake Garda"
+      },
+      {
+        "quote": "Kajetan helped build awareness of our shop on TikTok. In just a few weeks our videos were watched over a million times.",
+        "author": "Anna",
+        "role": "SimplyBuy"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Tell me what you need",
+    "lead": "And I’ll take care of the rest. We can’t get started without this step :)",
+    "mailLabel": "Email",
+    "mailSubject": "Working with Kajetano"
+  },
+  "footer": {
+    "hello": "Wow, you scrolled all the way down here?! Virtual high five.",
+    "image": "kajetan-astronauta.jpg",
+    "imageAlt": "Kajetan in a space suit making a shaka sign with both hands"
+  }
+}

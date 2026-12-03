@@ -1,5 +1,30 @@
 {
-  "_info": "CAŁA TREŚĆ STRONY. Zmieniasz tekst tutaj, zapisujesz, robisz git push. Zdjęcia leżą w src/assets/img, a tu podajesz tylko nazwę pliku.",
+  "_info": "CAŁA TREŚĆ POLSKIEJ STRONY. Zmieniasz tekst tutaj, zapisujesz, robisz git push. Zdjęcia leżą w src/assets/img, a tu podajesz tylko nazwę pliku. Wersja angielska: site.en.json (te same pola).",
+  "lang": {
+    "code": "pl",
+    "locale": "pl_PL",
+    "path": "/",
+    "other": {
+      "code": "en",
+      "locale": "en_GB",
+      "label": "EN",
+      "name": "English version",
+      "href": "/en/"
+    }
+  },
+  "ui": {
+    "skip": "Przejdź do treści",
+    "homeAria": "Kajetano, na górę strony",
+    "navAria": "Główna",
+    "contact": "Kontakt",
+    "profilesAria": "Moje profile",
+    "hello": "Cześć!",
+    "writeMail": "Napisz maila",
+    "footerNavAria": "Stopka",
+    "social": "Social media",
+    "noCookies": "Bez ciasteczek.",
+    "ogAlt": "Kajetano – Kajetan Pilachowski, marketing w social mediach"
+  },
   "meta": {
     "url": "https://kajetano.pl",
     "title": "Kajetano – marketing w social mediach, UGC i relacje z eventów",

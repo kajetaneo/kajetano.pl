@@ -2,10 +2,15 @@
 import '@fontsource-variable/bricolage-grotesque/wght.css';
 import '@fontsource-variable/inter';
 import '../styles/global.css';
-import site from '../content/site.json';
+import pl from '../content/site.json';
+import en from '../content/site.en.json';
+import type { Site } from '../lib/site';
 
-interface Props { title?: string; description?: string; noindex?: boolean }
-const { title = site.meta.title, description = site.meta.description, noindex = false } = Astro.props;
+interface Props { site?: Site; title?: string; description?: string; noindex?: boolean }
+const { site = pl, noindex = false } = Astro.props;
+const { title = site.meta.title, description = site.meta.description } = Astro.props;
+const { lang, ui } = site;
+const alternates = [pl, en].map((s) => ({ code: s.lang.code, href: new URL(s.lang.path, s.meta.url).href }));
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const canonical = new URL(Astro.url.pathname, site.meta.url).href;
@@ -24,7 +29,7 @@ const jsonLd = {
 };
 ---
 <!doctype html>
-<html lang="pl">
+<html lang={lang.code}>
   <head>
     <meta charset="utf-8" />
     <script is:inline>document.documentElement.classList.add('js')</script>
@@ -37,7 +42,8 @@ const jsonLd = {
     <meta name="theme-color" content="#fbf8f3" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:locale" content={lang.locale} />
+    <meta property="og:locale:alternate" content={lang.other.locale} />
     <meta property="og:site_name" content="Kajetano" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -45,7 +51,7 @@ const jsonLd = {
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Kajetano – Kajetan Pilachowski, marketing w social mediach" />
+    <meta property="og:image:alt" content={ui.ogAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
@@ -56,11 +62,13 @@ const jsonLd = {
     <link rel="apple-touch-icon" href={`${base}apple-touch-icon.png`} />
     <link rel="manifest" href={`${base}site.webmanifest`} />
     <link rel="sitemap" href={`${base}sitemap-index.xml`} />
+    {!noindex && alternates.map((a) => <link rel="alternate" hreflang={a.code} href={a.href} />)}
+    {!noindex && <link rel="alternate" hreflang="x-default" href={alternates[0].href} />}
 
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   </head>
   <body>
-    <a class="skip" href="#tresc">Przejdź do treści</a>
+    <a class="skip" href="#tresc">{ui.skip}</a>
     <slot />
   </body>
 </html>

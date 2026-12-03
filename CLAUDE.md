@@ -4,9 +4,10 @@ Statyczna strona Kajetana Pilachowskiego (Kajetano) w Astro, hostowana za darmo 
 
 ## Gdzie co jest
 - **Cała treść**: `src/content/site.json`. Teksty, liczby, usługi, portfolio, opinie, kontakt, social media i meta SEO. Prawie każda zmiana treści to edycja tylko tego pliku.
+- **Wersja angielska** (`kajetano.pl/en/`): `src/content/site.en.json`, te same pola co `site.json`. Zmiana treści (nowy projekt, liczby, usługa) zwykle wymaga edycji **obu** plików. Teksty interfejsu (menu, stopka, przełącznik PL/EN) są w sekcjach `ui` i `lang`.
 - **Zdjęcia**: `src/assets/img/`. W `site.json` podaje się samą nazwę pliku (np. `"image": "narwal-scena.jpg"`). Astro samo robi z nich AVIF/WebP w kilku rozmiarach. Nowe zdjęcie: wrzuć plik do folderu, wpisz nazwę i opis (`imageAlt`) w `site.json`.
-- **Układ strony**: `src/pages/index.astro` (sekcje), `src/layouts/Base.astro` (head, SEO, JSON-LD, favicony), `src/styles/global.css` (wygląd), `src/scripts/main.ts` (e-mail składany w JS, animacje, przełączanie zdjęć).
-- **Pliki statyczne**: `public/` (favicony, `og.jpg` 1200×630, `robots.txt`, manifest).
+- **Układ strony**: `src/components/Page.astro` (sekcje, wspólne dla PL i EN; `src/pages/index.astro` i `src/pages/en/index.astro` tylko podają treść), `src/layouts/Base.astro` (head, SEO, JSON-LD, favicony), `src/styles/global.css` (wygląd), `src/scripts/main.ts` (e-mail składany w JS, animacje, przełączanie zdjęć).
+- **Pliki statyczne**: `public/` (favicony, `og.jpg` i `og-en.jpg` 1200×630, `robots.txt`, manifest). Obrazki do udostępniania generuje `bash scripts/og/render.sh` z szablonu `scripts/og/og.html` (po zmianie liczb na nich trzeba je wygenerować ponownie).
 - `_stara-strona/`: kopia mediów i HTML ze starego WordPressa. Nie trafia do repo (jest w `.gitignore`).
 
 ## Podgląd lokalnie
