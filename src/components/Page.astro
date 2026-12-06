@@ -7,7 +7,7 @@ import type { Site } from '../lib/site';
 
 interface Props { site: Site }
 const { site } = Astro.props;
-const { hero, about, services, stats, portfolio, testimonials, contact, footer, person, socials, nav, ui, lang } = site;
+const { hero, about, services, stats, portfolio, app, testimonials, contact, footer, person, socials, nav, ui, lang } = site;
 const stage = [
   { key: 'start', src: hero.image, alt: hero.imageAlt },
   { key: 'o-mnie', src: about.image, alt: about.imageAlt },
@@ -117,6 +117,26 @@ const year = new Date().getFullYear();
             ))}
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="app" id="airportify" aria-labelledby="h-app">
+      <div class="app-text">
+        <h2 id="h-app" class="rise">{app.title}<span class="dot">.</span></h2>
+        <p class="lead rise" style="--i:1">{app.lead}</p>
+        <ul class="rise" style="--i:2">
+          {app.features.map((f) => <li>{f}</li>)}
+        </ul>
+        <div class="actions rise" style="--i:3">
+          {app.stores.map((st, i) => <a class={`btn ${i === 0 ? 'btn--accent' : 'btn--quiet'}`} href={st.url} target="_blank" rel="noopener">{st.label}</a>)}
+          <a class="link" href={app.site.url} target="_blank" rel="noopener">{app.site.label}&nbsp;<span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="note rise" style="--i:4">{app.note}</p>
+      </div>
+      <div class="screens">
+        {app.images.map((im, i) => (
+          <div class="screen rise" style={`--i:${i}`}><Picture src={img(im.image)} formats={fmt} widths={[240, 400, 600]} sizes="(max-width: 900px) 62vw, 16vw" alt={im.imageAlt} loading="lazy" /></div>
+        ))}
       </div>
     </section>
 

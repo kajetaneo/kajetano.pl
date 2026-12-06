@@ -70,6 +70,10 @@
       "href": "#portfolio"
     },
     {
+      "label": "Airportify",
+      "href": "#airportify"
+    },
+    {
       "label": "Testimonials",
       "href": "#opinie"
     }
@@ -260,6 +264,44 @@
         "image": "simplybuy.jpg",
         "imageAlt": "Young man running across a square in Warsaw with a mystery box",
         "imagePosition": "50% 25%"
+      }
+    ]
+  },
+  "app": {
+    "title": "Airportify",
+    "lead": "I’m building my own app for travellers. Airports and trips in one app, free for iPhone and Android.",
+    "features": [
+      "Water, Wi‑Fi, power and lounges at airports, checked by travellers.",
+      "Your next flight at hand: local times, weather at your destination and your airline’s baggage rules.",
+      "A passport that collects a stamp for every country, and magnets from every city."
+    ],
+    "note": "Free · works offline · PL & EN",
+    "stores": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id6816541702"
+      },
+      {
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=app.airportify"
+      }
+    ],
+    "site": {
+      "label": "airportify.app",
+      "url": "https://airportify.app/"
+    },
+    "images": [
+      {
+        "image": "airportify-en-airport.webp",
+        "imageAlt": "Airportify screen for Barcelona airport: Wi‑Fi, water and charging"
+      },
+      {
+        "image": "airportify-en-passport.webp",
+        "imageAlt": "Airportify screen with a passport full of stamps from Japan and the US"
+      },
+      {
+        "image": "airportify-en-magnets.webp",
+        "imageAlt": "Airportify screen with a fridge full of city magnets"
       }
     ]
   },

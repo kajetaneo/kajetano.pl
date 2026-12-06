@@ -70,6 +70,10 @@
       "href": "#portfolio"
     },
     {
+      "label": "Airportify",
+      "href": "#airportify"
+    },
+    {
       "label": "Opinie",
       "href": "#opinie"
     }
@@ -260,6 +264,44 @@
         "image": "simplybuy.jpg",
         "imageAlt": "Chłopak biegnie przez plac w Warszawie z pudełkiem mystery box",
         "imagePosition": "50% 25%"
+      }
+    ]
+  },
+  "app": {
+    "title": "Airportify",
+    "lead": "Tworzę własną aplikację dla podróżujących. Lotnisko i podróże w jednej apce, za darmo na iPhone’a i Androida.",
+    "features": [
+      "Woda, Wi‑Fi, gniazdka i saloniki na lotniskach, sprawdzone przez podróżnych.",
+      "Najbliższy lot pod ręką: godziny lokalne, pogoda na miejscu i zasady bagażu Twojej linii.",
+      "Paszport, który sam zbiera pieczątki z każdego kraju, i magnesy z każdego miasta."
+    ],
+    "note": "Za darmo · działa offline · PL i EN",
+    "stores": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id6816541702"
+      },
+      {
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=app.airportify"
+      }
+    ],
+    "site": {
+      "label": "airportify.app",
+      "url": "https://airportify.app/pl"
+    },
+    "images": [
+      {
+        "image": "airportify-lotnisko.webp",
+        "imageAlt": "Ekran Airportify z lotniskiem w Barcelonie: Wi‑Fi, woda i ładowanie"
+      },
+      {
+        "image": "airportify-paszport.webp",
+        "imageAlt": "Ekran Airportify z paszportem i pieczątkami z Japonii i Francji"
+      },
+      {
+        "image": "airportify-magnesy.webp",
+        "imageAlt": "Ekran Airportify z lodówką pełną magnesów z miast"
       }
     ]
   },
