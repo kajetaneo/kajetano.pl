@@ -135,7 +135,7 @@ const year = new Date().getFullYear();
       </div>
       <div class="screens">
         {app.images.map((im, i) => (
-          <div class="screen rise" style={`--i:${i}`}><Picture src={img(im.image)} formats={fmt} widths={[240, 400, 600]} sizes="(max-width: 900px) 62vw, 16vw" alt={im.imageAlt} loading="lazy" /></div>
+          <div class="screen rise" style={`--i:${i}`}><Picture src={img(im.image)} formats={fmt} widths={[240, 400, 600]} sizes="(max-width: 900px) 30vw, 16vw" alt={im.imageAlt} loading="lazy" /></div>
         ))}
       </div>
     </section>

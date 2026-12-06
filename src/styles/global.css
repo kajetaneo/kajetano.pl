@@ -328,10 +328,9 @@ p { text-wrap: pretty; }
 
   .app { display: block; padding: 32px 0 32px 20px; overflow: hidden; }
   .app-text { padding-right: 20px; }
-  .screens { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin-top: 40px; padding-right: 20px; scrollbar-width: none; }
-  .screens::-webkit-scrollbar { display: none; }
-  .screen { flex: 0 0 62%; scroll-snap-align: start; }
-  .screen:nth-child(2) { margin-top: 0; }
+  .screens { gap: 8px; margin-top: 32px; padding-right: 20px; }
+  .screen { border-radius: 12px; }
+  .screen:nth-child(2) { margin-top: 20px; }
   .quotes h2 { position: static; margin-bottom: 48px; }
   .contact-head p { margin-top: 20px; }
   .rows small { display: none; }
