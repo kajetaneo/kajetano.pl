@@ -22,15 +22,22 @@
     "writeMail": "Send me an email",
     "footerNavAria": "Footer",
     "social": "Social media",
-    "noCookies": "No cookies.",
-    "ogAlt": "Kajetano – Kajetan Pilachowski, social media marketing"
+    "ogAlt": "Kajetano – Kajetan Pilachowski, social media marketing",
+    "consentText": "I use Google Analytics to see how many people visit and where they come from. I only set analytics cookies with your consent. Without it, visits are counted anonymously, with no cookies.",
+    "consentAccept": "Accept",
+    "consentReject": "Reject",
+    "consentAria": "Cookie consent",
+    "cookieSettings": "Cookie settings",
+    "privacy": "Privacy",
+    "privacyHref": "/en/privacy/"
   },
   "meta": {
     "url": "https://kajetano.pl",
     "title": "Kajetano – social media marketing, UGC and live event coverage",
     "description": "Kajetan Pilachowski (Kajetano): travel creator and marketer from Poland. Live event coverage on social media, UGC video, video ads and influencer campaigns with a creator followed by 150,000+ people.",
     "ogImage": "og-en.jpg",
-    "googleVerification": "hq5FANgh0PwZ9kkK5koHrV19RC2oXvy9t4lNsgJovuo"
+    "googleVerification": "hq5FANgh0PwZ9kkK5koHrV19RC2oXvy9t4lNsgJovuo",
+    "gaId": "G-E5HPG69BCB"
   },
   "person": {
     "name": "Kajetan Pilachowski",
@@ -340,5 +347,46 @@
     "hello": "Wow, you scrolled all the way down here?! Virtual high five.",
     "image": "kajetan-astronauta.jpg",
     "imageAlt": "Kajetan in a space suit making a shaka sign with both hands"
+  },
+  "privacy": {
+    "title": "Privacy and cookies",
+    "metaTitle": "Privacy and cookies – Kajetano",
+    "metaDescription": "What data kajetano.pl collects, why, and how to change your Google Analytics cookie consent.",
+    "updated": "Last updated: 21 December 2026",
+    "sections": [
+      {
+        "h": "Who is responsible",
+        "p": [
+          "kajetano.pl is run by Kajetan Pilachowski. For anything about your data, email the address in the Contact section of the home page."
+        ]
+      },
+      {
+        "h": "Google Analytics",
+        "p": [
+          "I use Google Analytics 4 (Google Ireland Ltd.) to see how many people visit the site, where they come from and which sections they read.",
+          "Analytics cookies are only set after you click “Accept” on the banner. The legal basis is your consent (Art. 6(1)(a) GDPR). Without consent, Google only receives anonymous signals about the visit, with no cookies and no identifier for your browser.",
+          "Google may also process this data outside the European Economic Area, as described in its privacy policy. Google Analytics data is kept for no longer than 14 months."
+        ]
+      },
+      {
+        "h": "What I don’t do",
+        "p": [
+          "I don’t use advertising cookies, don’t track you across other sites and don’t sell data. The site has no forms, so it doesn’t collect your contact details. Your consent choice is stored only in your own browser (localStorage)."
+        ]
+      },
+      {
+        "h": "Changing your consent",
+        "p": [
+          "You can withdraw or give consent at any time with the “Cookie settings” button in the footer. Withdrawing consent doesn’t affect anything that happened before."
+        ]
+      },
+      {
+        "h": "Your rights",
+        "p": [
+          "You have the right to access, correct and delete your data, to restrict or object to processing, and to complain to the Polish data protection authority (Prezes UODO)."
+        ]
+      }
+    ],
+    "back": "Back to the home page"
   }
 }

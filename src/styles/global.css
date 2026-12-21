@@ -286,6 +286,33 @@ p { text-wrap: pretty; }
 .foot .cols b { display: block; margin-bottom: 6px; }
 .foot .cols ul { list-style: none; padding: 0; }
 .foot .legal { margin-top: auto; font-size: var(--t-sm); color: var(--muted); }
+.foot .legal a, .foot .legal button { color: inherit; text-decoration: underline; text-underline-offset: 3px; font-size: inherit; }
+.foot .legal a:hover, .foot .legal button:hover { color: var(--ink); }
+
+/* ---------- Baner zgody ---------- */
+.consent {
+  position: fixed; z-index: 50; left: var(--m); bottom: var(--m); width: min(560px, calc(100% - 2 * var(--m)));
+  background: var(--ink); color: var(--on-dark); border-radius: var(--radius); padding: 20px 22px;
+  box-shadow: 0 24px 60px -24px rgba(16, 20, 24, .6); font-size: var(--t-sm); line-height: 1.5;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; /* bez czekania na font: baner nie skacze */
+}
+.consent .btn { font-family: inherit; }
+.consent { display: none; }
+.ask-consent .consent { display: block; }
+.consent .link { color: var(--on-dark); }
+.consent-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+.consent .btn { min-height: 44px; justify-content: center; font-size: 15px; }
+.consent .btn--quiet { background: var(--dark-2); color: var(--on-dark); }
+.consent .btn--quiet:hover { background: #262e38; }
+
+/* ---------- Strona prywatności ---------- */
+.privacy { max-width: 760px; padding: calc(var(--header) + clamp(48px, 8vw, 120px)) var(--m) clamp(80px, 10vw, 140px); margin-inline: auto; }
+.privacy .wordmark { position: absolute; top: 20px; left: var(--m); }
+.privacy h1 { font-size: var(--t-h2); }
+.privacy .updated { margin-top: 16px; color: var(--muted); font-size: var(--t-sm); }
+.privacy h2 { font-size: var(--t-h3); margin-top: 48px; margin-bottom: 14px; }
+.privacy p + p { margin-top: 1em; }
+.privacy .actions { margin-top: 56px; display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* ---------- Wejścia (tylko z JS i bez reduced motion) ---------- */
 /* hero: od razu widoczny, tylko lekki ruch w górę (nie opóźnia pierwszego malowania) */

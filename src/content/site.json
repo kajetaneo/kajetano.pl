@@ -22,15 +22,22 @@
     "writeMail": "Napisz maila",
     "footerNavAria": "Stopka",
     "social": "Social media",
-    "noCookies": "Bez ciasteczek.",
-    "ogAlt": "Kajetano – Kajetan Pilachowski, marketing w social mediach"
+    "ogAlt": "Kajetano – Kajetan Pilachowski, marketing w social mediach",
+    "consentText": "Używam Google Analytics, żeby wiedzieć, ile osób tu zagląda i skąd. Ciasteczka analityczne zapiszę tylko za Twoją zgodą. Bez niej liczę wizyty anonimowo, bez ciasteczek.",
+    "consentAccept": "Akceptuję",
+    "consentReject": "Odrzucam",
+    "consentAria": "Zgoda na ciasteczka",
+    "cookieSettings": "Ustawienia ciasteczek",
+    "privacy": "Prywatność",
+    "privacyHref": "/prywatnosc/"
   },
   "meta": {
     "url": "https://kajetano.pl",
     "title": "Kajetano – marketing w social mediach, UGC i relacje z eventów",
     "description": "Kajetan Pilachowski (Kajetano): twórca podróżniczy i marketingowiec. Relacje z eventów w social mediach, wideo UGC, reklamy i kampanie z influencerem, którego śledzi ponad 150 000 osób.",
     "ogImage": "og.jpg",
-    "googleVerification": "hq5FANgh0PwZ9kkK5koHrV19RC2oXvy9t4lNsgJovuo"
+    "googleVerification": "hq5FANgh0PwZ9kkK5koHrV19RC2oXvy9t4lNsgJovuo",
+    "gaId": "G-E5HPG69BCB"
   },
   "person": {
     "name": "Kajetan Pilachowski",
@@ -340,5 +347,46 @@
     "hello": "Wow, doscrollował_ś aż tu?! Przybijam wirtualną piątkę.",
     "image": "kajetan-astronauta.jpg",
     "imageAlt": "Kajetan w skafandrze pokazuje gest shaka obiema dłońmi"
+  },
+  "privacy": {
+    "title": "Prywatność i ciasteczka",
+    "metaTitle": "Prywatność i ciasteczka – Kajetano",
+    "metaDescription": "Jakie dane zbiera kajetano.pl, po co i jak zmienić zgodę na ciasteczka Google Analytics.",
+    "updated": "Ostatnia zmiana: 21 grudnia 2026",
+    "sections": [
+      {
+        "h": "Kto odpowiada za dane",
+        "p": [
+          "Stronę kajetano.pl prowadzi Kajetan Pilachowski. W sprawie danych napisz na adres z sekcji Kontakt na stronie głównej."
+        ]
+      },
+      {
+        "h": "Google Analytics",
+        "p": [
+          "Używam Google Analytics 4 (Google Ireland Ltd.), żeby wiedzieć, ile osób odwiedza stronę, skąd przychodzi i które sekcje czyta.",
+          "Ciasteczka analityczne zapisuję tylko po kliknięciu „Akceptuję” na banerze. Podstawą jest Twoja zgoda (art. 6 ust. 1 lit. a RODO). Bez zgody Google dostaje tylko anonimowe sygnały o wizycie, bez ciasteczek i bez identyfikatora Twojej przeglądarki.",
+          "Google może przetwarzać te dane także poza Europejskim Obszarem Gospodarczym, na zasadach opisanych w jego polityce prywatności. Dane w Google Analytics przechowuję najwyżej 14 miesięcy."
+        ]
+      },
+      {
+        "h": "Czego nie robię",
+        "p": [
+          "Nie używam ciasteczek reklamowych, nie śledzę Cię na innych stronach i nie sprzedaję danych. Strona nie ma formularzy, więc nie zbiera Twoich danych kontaktowych. Twoją decyzję o zgodzie zapamiętuje tylko Twoja przeglądarka (localStorage)."
+        ]
+      },
+      {
+        "h": "Jak zmienić zgodę",
+        "p": [
+          "Zgodę możesz w każdej chwili wycofać albo dać ponownie przyciskiem „Ustawienia ciasteczek” w stopce strony. Wycofanie zgody nie wpływa na to, co działo się wcześniej."
+        ]
+      },
+      {
+        "h": "Twoje prawa",
+        "p": [
+          "Masz prawo do dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i sprzeciwu, a także prawo do skargi do Prezesa Urzędu Ochrony Danych Osobowych."
+        ]
+      }
+    ],
+    "back": "Wróć na stronę główną"
   }
 }

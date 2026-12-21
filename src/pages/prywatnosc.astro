@@ -1,0 +1,24 @@
+---
+// Polityka prywatności (PL). Treść: sekcja "privacy" w src/content/site.json.
+import Base from '../layouts/Base.astro';
+import site from '../content/site.json';
+const { privacy, ui, lang } = site;
+const paths = { pl: '/prywatnosc/', en: '/en/privacy/' };
+---
+<Base site={site} title={privacy.metaTitle} description={privacy.metaDescription} paths={paths}>
+  <main id="tresc" class="privacy">
+    <a class="wordmark" href={lang.path}>kajetano<span>.</span></a>
+    <h1>{privacy.title}</h1>
+    <p class="updated">{privacy.updated}</p>
+    {privacy.sections.map((s) => (
+      <section>
+        <h2>{s.h}</h2>
+        {s.p.map((t) => <p>{t}</p>)}
+      </section>
+    ))}
+    <div class="actions">
+      <a class="btn btn--accent" href={lang.path}>{privacy.back} <span class="arrow" aria-hidden="true">→</span></a>
+      <button type="button" class="btn btn--quiet" data-consent-open>{ui.cookieSettings}</button>
+    </div>
+  </main>
+</Base>

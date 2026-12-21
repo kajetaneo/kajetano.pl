@@ -22,7 +22,7 @@ npm run build && npm run preview   # wersja produkcyjna, http://localhost:4322
 
 ## Zasady
 - Język polski, ton luźny, „peer-to-peer”.
-- Bez ciasteczek i bez trackerów. Analityka tylko bezcookiesowa i tylko po zgodzie Kajetana.
+- Analityka: Google Analytics 4 (`meta.gaId` w `site.json`) z Consent Mode, decyzja Kajetana z 21.12.2026. Domyślnie wszystko `denied`; ciasteczka `_ga` dopiero po „Akceptuję” na banerze (`src/scripts/consent.ts`, wybór w localStorage `kajetano-consent`). Stopka ma „Ustawienia ciasteczek” do zmiany decyzji, a polityka jest w sekcji `privacy` obu plików treści (strony `/prywatnosc/` i `/en/privacy/`). Żadnych innych trackerów ani ciasteczek reklamowych. Zmiana tego, co zbieramy, wymaga aktualizacji polityki.
 - E-mail nie może być w HTML jako zwykły tekst: zostaje `data-u`/`data-d` + `js-mail` (fallback `kontakt(małpa)kajetano.pl`).
 - Zachować tag weryfikacyjny Google (`meta.googleVerification` w `site.json`).
 - Nie używać GIF-a z „The Office” ze starej strony (prawa autorskie).
