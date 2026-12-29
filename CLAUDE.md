@@ -8,6 +8,7 @@ Statyczna strona Kajetana Pilachowskiego (Kajetano) w Astro, hostowana za darmo 
 - **Zdjęcia**: `src/assets/img/`. W `site.json` podaje się samą nazwę pliku (np. `"image": "narwal-scena.jpg"`). Astro samo robi z nich AVIF/WebP w kilku rozmiarach. Nowe zdjęcie: wrzuć plik do folderu, wpisz nazwę i opis (`imageAlt`) w `site.json`.
 - **Układ strony**: `src/components/Page.astro` (sekcje, wspólne dla PL i EN; `src/pages/index.astro` i `src/pages/en/index.astro` tylko podają treść), `src/layouts/Base.astro` (head, SEO, JSON-LD, favicony), `src/styles/global.css` (wygląd), `src/scripts/main.ts` (e-mail składany w JS, animacje, przełączanie zdjęć).
 - **Pliki statyczne**: `public/` (favicony, `og.jpg` i `og-en.jpg` 1200×630, `robots.txt`, manifest). Obrazki do udostępniania generuje `bash scripts/og/render.sh` z szablonu `scripts/og/og.html` (po zmianie liczb na nich trzeba je wygenerować ponownie).
+- **Gra Janusz Biznesu**: `public/janusz-biznesu/prywatnosc/index.html` (polityka prywatności, adres podany w sklepach i AdMob) i `public/app-ads.txt` (AdMob). Nie zmieniać adresów. Źródło tekstu: `~/Szwagropol/sklep/`.
 - `_stara-strona/`: kopia mediów i HTML ze starego WordPressa. Nie trafia do repo (jest w `.gitignore`).
 
 ## Podgląd lokalnie
